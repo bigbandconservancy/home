@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Band Conservancy</title>
+    <meta name="description" content="The Big Band Conservancy: preserving, recreating, and adding to the legacy of the Big Band Era.">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Inter, system-ui, -apple-system, sans-serif; color: #fff; background: #111827; }
+
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 3;
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px;
+            padding: 12px 24px; background: rgba(17, 24, 39, 0.75);
+            backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+        }
+        nav a { color: #fff; text-decoration: none; padding: 6px 8px; border-radius: 4px; }
+        nav a:hover { background: #374151; }
+        nav .brand { font-size: 1.4rem; font-weight: 700; }
+
+        .hero {
+            position: relative; min-height: 100vh; min-height: 100svh;
+            display: flex; align-items: center; justify-content: center;
+            padding: 100px 24px 40px; text-align: center;
+            background: url('bbc_bk.jpg') center / cover no-repeat;
+        }
+        .hero::before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, 0.45); }
+        .hero-content { position: relative; max-width: 900px; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7); }
+        h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 20px; }
+        p { font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.6; margin-bottom: 32px; }
+        .button {
+            display: inline-block; padding: 14px 32px; border-radius: 999px;
+            background: #2563eb; color: #fff; font-size: 1.1rem; font-weight: 600;
+            text-decoration: none; text-shadow: none; transition: background 0.3s, transform 0.3s;
+        }
+        .button:hover { background: #1d4ed8; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+    <nav>
+        <a class="brand" href="/">Big Band Conservancy</a>
+        <div>
+            <a href="/">Home</a>
+            <a href="https://bigbandalumni.com">Big Band Alumni</a>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>The Big Band Conservancy</h1>
+            <p>A 501(c)(3) engaged in preserving, recreating, and introducing new creations to the legacy of the Big Band Era.</p>
+            <a class="button" href="https://rchartz.com/BBA">&#9654; Push Play for Big Band Alumni Radio</a>
+        </div>
+    </main>
+</body>
+</html>
