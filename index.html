@@ -45,6 +45,30 @@
         .about ol { padding-left: 1.4em; margin-bottom: 32px; font-size: 1.125rem; line-height: 1.75; }
         .about li { margin-bottom: 12px; }
         .about a { color: #93c5fd; }
+
+        /* Sheet music collage around the About text */
+        .about { position: relative; overflow: hidden; }
+        .about-inner { position: relative; z-index: 1; }
+        .sheets { position: absolute; top: 0; bottom: 0; width: calc(50% - 390px); overflow: hidden; pointer-events: none; }
+        .sheets.left { left: 0; }
+        .sheets.right { right: 0; }
+        .sheets img { position: absolute; width: 300px; height: auto; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.6); filter: brightness(0.85); }
+        .left img { right: 28px; }
+        .right img { left: 28px; }
+        .left img:nth-child(even) { right: max(28px, calc(100% - 320px)); }
+        .right img:nth-child(even) { left: max(28px, calc(100% - 320px)); }
+        .sheets img:nth-child(1) { top: 2%; transform: rotate(-6deg); }
+        .sheets img:nth-child(2) { top: 25%; transform: rotate(5deg); }
+        .sheets img:nth-child(3) { top: 49%; transform: rotate(-4deg); }
+        .sheets img:nth-child(4) { top: 72%; transform: rotate(6deg); }
+
+        /* Narrower screens: a fanned row above and below the text instead */
+        @media (max-width: 1099px) {
+            .about { padding: 0; }
+            .about-inner { padding: 40px 24px; }
+            .sheets { position: static; width: auto; height: 210px; display: flex; justify-content: center; align-items: center; }
+            .sheets img, .sheets img:nth-child(n) { position: static; width: 130px; flex: none; margin: 0 -12px; }
+        }
     </style>
 </head>
 <body>
@@ -74,6 +98,12 @@
     </main>
 
     <section class="about" id="about">
+        <div class="sheets left" aria-hidden="true">
+            <img src="sweet-dreams-1.jpg" alt="" loading="lazy" width="604" height="792">
+            <img src="sweet-dreams-2.jpg" alt="" loading="lazy" width="604" height="792">
+            <img src="sweet-dreams-3.jpg" alt="" loading="lazy" width="604" height="792">
+            <img src="sweet-dreams-4.jpg" alt="" loading="lazy" width="604" height="792">
+        </div>
         <div class="about-inner">
             <p>At The Big Band Conservancy, we are dedicated to preserving, promoting, and advancing the cultural, educational, and artistic legacy of mid-20th century Big Band Jazz, Swing, and Traditional Pop Vocals with Big Band accompaniment.</p>
             <p>One way of advancing our mission is through our support of The Big Band Alumni, a 17-piece orchestra with two vocalists, formed in 1999 by musicians who performed with the original &lsquo;name&rsquo; bands, such as Glenn Miller, Benny Goodman, Tommy Dorsey, Harry James, Count Basie, and Les Brown. The Alumni have played weekly ever since its inception &ndash; over 1000 performances. Considered by many to be the premier Big Band in Southern California, it is to LA what The Preservation Hall Jazz Band is to New Orleans &ndash; delivering traditional Big Band Jazz, Swing, and Classic Vocal Pop Standards &ndash; all with danceable tempos.</p>
@@ -87,6 +117,17 @@
                 <li><strong><a href="mailto:connect@bigbandconservancy.org">Volunteer</a>:</strong> Your time and skills can make an impact too.</li>
             </ol>
             <p>Thank you for supporting our work. Your support is invaluable.</p>
+        </div>
+        <div class="sheets right" aria-hidden="true">
+            <img src="sweet-dreams-5.jpg" alt="" loading="lazy" width="604" height="792">
+            <img src="sweet-dreams-6.jpg" alt="" loading="lazy" width="604" height="792">
+            <img src="sweet-dreams-7.jpg" alt="" loading="lazy" width="604" height="792">
+            <img src="sweet-dreams-8.jpg" alt="" loading="lazy" width="604" height="792">
+        </div>
+    </section>
+</body>
+</html>
+
         </div>
     </section>
 </body>
