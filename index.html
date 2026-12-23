@@ -36,6 +36,15 @@
             text-decoration: none; text-shadow: none; transition: background 0.3s, transform 0.3s;
         }
         .button:hover { background: #1d4ed8; transform: scale(1.05); }
+
+        html { scroll-behavior: smooth; }
+        .about { padding: 80px 24px; scroll-margin-top: 80px; }
+        .about-inner { max-width: 720px; margin: 0 auto; color: #e5e7eb; }
+        .about p { font-size: 1.125rem; line-height: 1.75; margin-bottom: 24px; }
+        .about h2 { font-size: 1.75rem; color: #fff; margin: 48px 0 20px; }
+        .about ol { padding-left: 1.4em; margin-bottom: 32px; font-size: 1.125rem; line-height: 1.75; }
+        .about li { margin-bottom: 12px; }
+        .about a { color: #93c5fd; }
     </style>
 </head>
 <body>
@@ -43,6 +52,7 @@
         <a class="brand" href="/">Big Band Conservancy</a>
         <div>
             <a href="/">Home</a>
+            <a href="#about">About</a>
             <a href="https://bigbandalumni.com">Big Band Alumni</a>
             <a href="mailto:connect@bigbandconservancy.org">Connect@</a>
         </div>
@@ -53,7 +63,27 @@
             <h1>The Big Band Conservancy</h1>
             <p>A 501(c)(3) engaged in preserving, recreating, and introducing new creations to the legacy of the Big Band Era.</p>
             <a class="button" href="https://rchartz.com/BBA/bba_radio.html">&#9654; Push Play for Big Band Alumni Radio</a>
+            <div style="margin-top: 16px;">
+    <a class="button" href="https://www.zeffy.com/en-US/donation-form/donate-to-the-non-profit-big-band-conservancy-supporting-the-big-band-alumni">&#9829; Donate</a>
+</div>
         </div>
     </main>
+
+    <section class="about" id="about">
+        <div class="about-inner">
+            <p>At The Big Band Conservancy, we are dedicated to preserving, promoting, and advancing the cultural, educational, and artistic legacy of mid-20th century Big Band Jazz, Swing, and Traditional Pop Vocals with Big Band accompaniment.</p>
+            <p>One way of advancing our mission is through our support of The Big Band Alumni, a 17-piece orchestra with two vocalists, formed in 1999 by musicians who performed with the original &lsquo;name&rsquo; bands, such as Glenn Miller, Benny Goodman, Tommy Dorsey, Harry James, Count Basie, and Les Brown. The Alumni have played weekly ever since its inception &ndash; over 1000 performances. Considered by many to be the premier Big Band in Southern California, it is to LA what The Preservation Hall Jazz Band is to New Orleans &ndash; delivering traditional Big Band Jazz, Swing, and Classic Vocal Pop Standards &ndash; all with danceable tempos.</p>
+            <p>In addition to supporting our mission through live and virtual performances from The Big Band Alumni and other musical organizations - our goals include delivering innovative educational programs, commissioning new works in the Big Band style, and building archival resources to safeguard this vital chapter of American history and identity.</p>
+            <p>Through these efforts, we aim to foster appreciation among new generations, support artists, and contribute to the cultural enrichment of our community and the world.</p>
+
+            <h2>How you can help power our work:</h2>
+            <ol>
+                <li><strong>Donate:</strong> Every dollar counts. Contribute now to help us continue our mission.</li>
+                <li><strong>Share:</strong> Share with your friends, family, and on social media. Your advocacy can amplify our impact.</li>
+                <li><strong><a href="mailto:connect@bigbandconservancy.org">Volunteer</a>:</strong> Your time and skills can make an impact too.</li>
+            </ol>
+            <p>Thank you for supporting our work. Your support is invaluable.</p>
+        </div>
+    </section>
 </body>
 </html>
