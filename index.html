@@ -70,6 +70,11 @@
             .sheets { position: static; width: auto; height: 210px; display: flex; justify-content: center; align-items: center; }
             .sheets img, .sheets img:nth-child(n) { position: static; width: 130px; flex: none; margin: 0 -12px; }
         }
+        .scroll-cue { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); color: #fff; text-decoration: none; text-align: center; font-size: 0.95rem; white-space: nowrap; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8); }
+        .scroll-cue span { display: block; font-size: 1.6rem; line-height: 1; animation: nudge 1.6s ease-in-out infinite; }
+        @keyframes nudge { 50% { transform: translateY(6px); } }
+        @media (prefers-reduced-motion: reduce) { .scroll-cue span { animation: none; } }
+        .hero { padding-bottom: 90px; }
     </style>
 </head>
 <body>
@@ -96,6 +101,7 @@
     </p>
 </div>
         </div>
+        <a class="scroll-cue" href="#about">Scroll for more<span>&#8964;</span></a>
     </main>
 
     <section class="about" id="about">
@@ -124,6 +130,11 @@
             <img src="sweet-dreams-1.jpg" alt="" loading="lazy" width="604" height="792">
             <img src="chart-7.jpg" alt="" loading="lazy" width="604" height="792">
             <img src="chart-8.jpg" alt="" loading="lazy" width="604" height="792">
+        </div>
+    </section>
+</body>
+</html>
+
         </div>
     </section>
 </body>
